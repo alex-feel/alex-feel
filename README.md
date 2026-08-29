@@ -16,7 +16,7 @@ I build applied AI systems end to end: agent platforms, enterprise retrieval, MC
 
 - [MCP Context Server](https://github.com/alex-feel/mcp-context-server) — persistent agent memory: full-text, semantic, and hybrid retrieval behind MCP, on PyPI and in the official MCP Registry
 - [Claude Code Toolbox](https://github.com/alex-feel/claude-code-toolbox) — one-command Claude Code environments for real teams
-- [CXR Draft Auditor](https://huggingface.co/spaces/build-small-hackathon/cxr-draft-auditor) — a fine-tuned 4B medical model paired with a stock 4B parser, with a held-out evaluation harness
+- [CXR Draft Auditor](https://github.com/alex-feel/cxr-draft-auditor) — a fine-tuned 4B medical model paired with a stock 4B parser, with a held-out evaluation harness
 - The enterprise systems — a shared retrieval platform, a production YouTrack MCP server, an AI localization product with measured savings — are written up on [alexfeel.info](https://www.alexfeel.info/projects/)
 
 ## Elsewhere
