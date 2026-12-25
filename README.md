@@ -18,7 +18,6 @@ I am most interested in senior product and product-engineering roles that turn f
 
 ## Selected work
 
-- [MCP Context Server](https://github.com/GetActionSpace/mcp-context-server): durable, searchable memory for LLM agents, with semantic, full-text, and hybrid retrieval behind MCP. On PyPI and in the official MCP Registry.
 - [Claude Code Toolbox](https://github.com/alex-feel/claude-code-toolbox): one declarative config captures a whole Claude Code environment, and a single command sets it up on Windows, macOS, or Linux.
 - [CXR Draft Auditor](https://github.com/alex-feel/cxr-draft-auditor): a research and educational second read for chest X-ray drafts, built from two tiny 4B models and a deterministic comparator, with a held-out evaluation harness. Not a medical device.
 - [Claude Code Artifacts](https://github.com/alex-feel/claude-code-artifacts-public): a public library of reusable Claude Code extensions (environment configurations, skills, rules, hooks, agents, and slash commands).
